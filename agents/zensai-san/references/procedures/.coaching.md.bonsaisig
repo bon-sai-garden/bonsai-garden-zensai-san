@@ -4,9 +4,9 @@
   "signer": "zensai-san",
   "role": "owner",
   "fingerprint": "038019e65abdc0279870941e6ed942ae",
-  "timestamp": "2026-10-30T15:14:37Z",
+  "timestamp": "2026-12-25T09:23:11Z",
   "algorithm": "ed25519+blake2b512",
   "target": "references/procedures/coaching.md",
-  "file-hash": "d8f8142b29f1d7f384d34d6ff014b8d22b10b67514ed58d37e7f337e093349b172d77399fdf18ea83008d38fd7919132c95ceefe72123fa6d28874d6b908612c",
-  "signature": "wotBOEioSxIir54asY6vyFg+hWWlpQ8XYzezafqrolMwg8qtzwzxys4cpI7YOIJ4xUlcocIOj0XK1HVJ47B6DQ=="
+  "file-hash": "1063b6d962a29655c97e1c5d8a2666c38d61bcf29cb3960ebcab39548bc7b4a76d467a4795b9ca7404023d2a35905b1df39ef34010e27c71126bca584d2dea7b",
+  "signature": "uWTjsu7Li3Vm646DFBUBEbhCRO5/K3L9jqs2UmEKUv70IoD9ZPOCe+iPwRJ3r8ukhc+MritbWoaBsR+yzy4qCg=="
 }

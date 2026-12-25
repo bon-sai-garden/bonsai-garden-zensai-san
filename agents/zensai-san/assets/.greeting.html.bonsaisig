@@ -1,12 +1,12 @@
 {
   "format": "bonsaisig/2",
-  "id": "01M5Y1QVZ520WP839DJCJQ22KE",
+  "id": "01MAP85V3485G2N007M5JAG8XT",
   "signer": "zensai-san",
   "role": "owner",
   "fingerprint": "038019e65abdc0279870941e6ed942ae",
-  "timestamp": "2026-10-29T18:15:47Z",
+  "timestamp": "2026-12-25T09:23:11Z",
   "algorithm": "ed25519+blake2b512",
-  "target": "agents/zensai-san/assets/greeting.html",
-  "file-hash": "77eb0a73bf8bc14b1204f7f3ee5f07a58f4ac7ccc0ee68931d60deeaf196814fc14f8d867298b103eb642de0c95fb16c1bff928c6dfc3f448ea278e28b2d8a25",
-  "signature": "ELbr+Wd3bE00KyQ3ff4aB5IDQPW1VAsY5VnumRm9VgrtQ5HD4bwrXOGlS0OcswbyQiFZtXoWnZBLQgFjZfpYBg=="
+  "target": "assets/greeting.html",
+  "file-hash": "4601273e69d63c78f622be90a0c0feac4bfa0bd3ab6547f57fd552515c456502778ce952f716152fb622b0e1344a7499646380c0c02a26516f3fc75fe8fb30f9",
+  "signature": "ek7r5EucCVal/0inWIZfH5EgZUeVkNTYrei8ZqML4pA82d4aqOapY1S5Wz51oOzdL/kmZyO7EzCOHsxicEbvBA=="
 }

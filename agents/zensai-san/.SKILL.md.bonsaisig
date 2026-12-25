@@ -4,9 +4,9 @@
   "signer": "zensai-san",
   "role": "owner",
   "fingerprint": "038019e65abdc0279870941e6ed942ae",
-  "timestamp": "2026-10-30T15:14:36Z",
+  "timestamp": "2026-12-25T09:23:11Z",
   "algorithm": "ed25519+blake2b512",
   "target": "SKILL.md",
-  "file-hash": "bc87723b228b08d8e4ab1e4c5bf5efb14ab190c2626eb509c1e6e2066c7b5463141829ba57ec954c7d9e623e0b4cdf94aa397a0a3dd365097f303ae6a7d240e8",
-  "signature": "JLLhEM7VbWxS8Zf5lNaoiUhmWyVcQPizGKtRmuPeYUMZteu0ox7QsAAdQdcYuXDlDO5O7/FaNUnLzneo54Z2Bg=="
+  "file-hash": "9f0d37b8e4a70126902de72a9863fe6fd9a1300dfde3f35846b22d60f0596d0f149177420a98054bc586b06f3f2e6e9294e0741e20879fbd5f408e9850608a5e",
+  "signature": "u0APxex1UuWkkVpGcK4fCP7JhKkxR7tyOFWak9jdXssJR56s8EgRm3fDxnEC9gk+I75I41CVgHkthbKIXUhPAg=="
 }

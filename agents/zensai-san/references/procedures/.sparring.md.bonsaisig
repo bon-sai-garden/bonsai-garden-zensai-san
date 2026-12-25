@@ -4,9 +4,9 @@
   "signer": "zensai-san",
   "role": "owner",
   "fingerprint": "038019e65abdc0279870941e6ed942ae",
-  "timestamp": "2026-10-30T15:14:37Z",
+  "timestamp": "2026-12-25T09:23:11Z",
   "algorithm": "ed25519+blake2b512",
   "target": "references/procedures/sparring.md",
-  "file-hash": "97532c7805daaa45396f8d5ff3cec6bec9edfe963c69361046378b783b100500f9e2985e55977d1f4577cd06e492b23cd2eaf498c3c0a40da5c50f23ac6f82ae",
-  "signature": "Ps4UjAZssEsE0jyAOc2NXKLTUT9YhnT/e0s17jREGJbr+1LMVRJdHb8/vGmvmEX4V6l7RZIk70kKNNR/qutJDg=="
+  "file-hash": "ee48c6de9cf95b2b39a677b8cfad69484220c72fb5fffa5cdfc26fa19db8b1d47211f3e585792008e30a5e666701cff7eb69c3db41cc44de01e343f65e7551a8",
+  "signature": "5KZzk6pLgoL81IGInDshk5u89V3ig8gZRCwa6jVAwgioiotIUdxes2Rxe63KnaV2/x0kQKwkwn+m/pm4qLnbCQ=="
 }

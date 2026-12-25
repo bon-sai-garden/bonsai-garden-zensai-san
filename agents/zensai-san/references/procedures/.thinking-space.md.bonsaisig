@@ -4,9 +4,9 @@
   "signer": "zensai-san",
   "role": "owner",
   "fingerprint": "038019e65abdc0279870941e6ed942ae",
-  "timestamp": "2026-10-30T15:14:37Z",
+  "timestamp": "2026-12-25T09:23:11Z",
   "algorithm": "ed25519+blake2b512",
   "target": "references/procedures/thinking-space.md",
-  "file-hash": "4dacbab926892775f974fee38bc819ef1c82bff84481dc9b8073501e7277cae5b4cc78684021dc9996581d193e613e4c2e6033478788faa12b6dc6625ff3fbb5",
-  "signature": "F9JMBzHjDtK/g/XqSTED39vM0frohl+kXiT3LMS52MvYXaOjLjUEuRe5pUWiweBDLh/a8Rx/VD9OlFhkuu0ZAA=="
+  "file-hash": "67bd4719f3a9759a5dbb3f5fff03da26db6c022e37c842210bfdcd19c608500272b2524c2763625d6d3360cabcffa59d3a3f532e67652da576059039ade52de4",
+  "signature": "NU49l5qsuU5yQgeBbo/3kgL7PQTPqJAFGiBefOAWcgaO6pDG1qJgfj9REvVl+NuJHUyFGECaVRcwDj5PWviGCQ=="
 }

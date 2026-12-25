@@ -15,7 +15,7 @@ Text and images, and one script: his integrity check, `scripts/integrity/check.p
 
 ## Install
 
-Cowork, the desktop app's agent mode, is not supported for now: its room drops the package's hidden seal files. Use Claude Code or Codex, installed as below.
+Cowork, the desktop app's agent mode, is not supported for now: its room drops the package's hidden seal files. Use Claude Code or OpenAI Codex, installed as below.
 
 He is a skill for Claude Code. Run both commands in the same folder:
 

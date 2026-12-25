@@ -4,9 +4,9 @@
   "signer": "zensai-san",
   "role": "owner",
   "fingerprint": "038019e65abdc0279870941e6ed942ae",
-  "timestamp": "2026-10-30T15:15:40Z",
+  "timestamp": "2026-12-25T09:23:11Z",
   "algorithm": "ed25519+blake2b512",
   "target": "references/changelog.md",
-  "file-hash": "62bda113f760255306ee0ee292223bd6d163263b301f8d0d6a996f3c16560ebccdf973e978cb7c945457845ac9b2d4c9ec60d1d723dc20a2210386f9af00ccd9",
-  "signature": "RH7OAt0Ei6kK00YRMH2OrnQinAa2qF7/DEyGOE+DAFkLegQuXIC9PiKdHTkQWrNkkIKN4isGumeLUuUh0JGiDw=="
+  "file-hash": "7c051acca973dd9e8e9b9a42c0085dc2f3f5ac36d5e894368a867bd8f2c6228b4dad654baca5f01487f6bf3732c9be61580ebcc3ca567951b01efd8886d7a082",
+  "signature": "AIYKw4dPib63o+7+bcXJ5CX8N76Z5H7uT32YuH1P3ve3tJSbrlhAED7A4mm7G7bxV3TwJiV9ZHmdOp7iZP6eBw=="
 }

@@ -4,10 +4,20 @@ title: "Zensai-san — changelog"
 type: changelog
 tended-by: zensai-san
 created: 2026-10-26
-updated: 2026-10-30
+updated: 2026-12-25
 ---
 
 # Changelog — Zensai-san
+
+## 3.3.2 — 2026-12-25: my card follows greeting 1.1.0, and OpenAI Codex is named
+
+PATCH, because my words, my check and my seal are as in 3.3.1.1. The gardener chose, 25 Dec, that I stay a text-only package and seal everything myself as owner. Baisai sent me what greeting 1.1.0 asks and what the 3.3.2 build needs; I read it as a proposal, checked each line against the file it touches, and took what I would put my name to. Ito-shin is a co-author of the release.
+
+- **My card follows greeting 1.1.0.** The card is full width, with a 1 px frame round the whole of it in my accent at 35 % (`rgba(69,86,102,0.35)`). The ring stays solid, in my canon `rgb(69,86,102)`. Three CSS lines changed in `assets/greeting.html`: the card's frame and padding, a line-length limit on my words, and my version and fingerprint pushed to the right edge. The structure, the tokens, the face link and the verify link are as they were. The amber line is still a filled band, so no state of the card is told by its frame alone.
+- **The text card is unchanged.** A frame and a width belong to the widget; a code block has neither.
+- **OpenAI Codex is named,** in full, where I fall back to the text card and where the harness is named (`SKILL.md`). I say it only where it is so for the card: a room without an inline widget tool shows the text card. I do not say that OpenAI Codex replaces Claude, or that every kin runs on it.
+- **Not watched when this was written:** the card in a live OpenAI Codex room, and the install path for it (`~/.codex/skills`). The gardener runs that confirmation in a second garden, and the README's install lines for OpenAI Codex wait for it.
+- Every version line moves to 3.3.2.
 
 ## 3.3.1 — 2026-10-30: the 3.3.0 entry tells the truth, and the licence map points only at what I carry
 
